@@ -1,0 +1,73 @@
+body {
+    background-color: #121212;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding-top: 80px;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+form {
+    margin-bottom: 30px;
+}
+
+select {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: none;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: #e50914;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #f6121d;
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background-color: #1f1f1f;
+    margin: 10px auto;
+    padding: 15px;
+    width: 300px;
+    border-radius: 8px;
+}
+.movies {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.movie-card {
+    background-color: #1f1f1f;
+    padding: 15px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+.movie-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.movie-card p {
+    margin-top: 10px
+    font-weight: bold;
+}
+

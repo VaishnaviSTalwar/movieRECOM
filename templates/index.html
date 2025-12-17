@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Recommendation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>🎬 Movie Recommendation</h1>
+
+    <form method="POST">
+        <select name="genre">
+            <option value="">-- Choose --</option>
+            <option value="Action">Action</option>
+            <option value="Comedy">Comedy</option>
+            <option value="Drama">Drama</option>
+        </select>
+
+        <button type="submit">Recommend</button>
+    </form>
+
+    {% if movie %}
+        <h2>Recommended Movies:</h2>
+        <div class="movies">
+    {% for m in movie %}
+        <div class="movie-card">
+            <img src="{{ m.poster }}" alt="{{ m.title }}">
+            <p>{{ m.title }}</p>
+        </div>
+    {% endfor %}
+</div>
+    {% endif %}
+
+</body>
+</html>
